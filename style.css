@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071a2e;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 10%;
+    background: #0c2540;
+}
+
+.navbar h2 span {
+    color: #00d9ff;
+}
+
+.navbar a {
+    color: #00d9ff;
+    text-decoration: none;
+}
+
+.hero {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.content {
+    max-width: 700px;
+}
+
+.tag {
+    color: #00d9ff;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #00d9ff;
+}
+
+.description {
+    color: #b8c8d9;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+button {
+    background: #00d9ff;
+    color: #071a2e;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00b8d9;
+}
+
+#message {
+    margin-top: 25px;
+    color: #00e5a0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0c2540;
+    color: #b8c8d9;
+    font-size: 13px;
+    line-height: 2;
+}
